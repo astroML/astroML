@@ -92,6 +92,17 @@ Linear Regression
    linear_model.BasisFunctionRegression
    linear_model.NadarayaWatson
 
+Regression with measurement errors
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``astroML.linear_model.LinearRegressionwithErrors`` fits a linear model when
+both the predictors and response have measurement uncertainties. See the
+`worked notebook on regression with measurement errors`_ for single- and
+multiple-predictor examples. Running the fitter requires PyMC3 and Theano.
+
+.. _worked notebook on regression with measurement errors:
+   https://www.astroml.org/astroML-notebooks/chapter8/astroml_chapter8_Regression_with_Errors_on_Dependent_and_Independent_Variables.html
+
 Functions
 ---------
 .. currentmodule:: astroML
